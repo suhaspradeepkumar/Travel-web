@@ -1,0 +1,16 @@
+{
+  "name": "karnataka-travel-tours",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack website for Karnataka travel and tours.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "nodemailer": "^8.0.4"
+  }
+}
